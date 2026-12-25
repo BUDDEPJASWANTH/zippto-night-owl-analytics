@@ -1,4 +1,4 @@
-# Zippto Night Owl — Data Analyst (Gen AI) Round 2
+# Zippto Night Owl — Data Analyst 
 
 A reproducible Python + SQLite + Streamlit analysis of the supplied Zippto Night Owl dataset.
 
