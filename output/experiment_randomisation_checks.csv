@@ -1,0 +1,3 @@
+check,statistic,p_value,degrees_freedom
+city_distribution_chi_square,2.4061572696258606,0.4924894781041237,3.0
+prelaunch_orders_welch_t,-0.22024504216871033,0.8256813902954211,

@@ -1,0 +1,5 @@
+forecast_week_number,forecast_night_orders,model
+8,3436,linear trend on observed weekly night orders; no seasonality / external drivers
+9,3384,linear trend on observed weekly night orders; no seasonality / external drivers
+10,3332,linear trend on observed weekly night orders; no seasonality / external drivers
+11,3281,linear trend on observed weekly night orders; no seasonality / external drivers

@@ -1,0 +1,3 @@
+I cleaned and standardized 340,249 raw order rows, resolving duplicate order IDs, city aliases, mixed UTC/IST timestamps, test orders and linked refund rows.
+I built reproducible Python/SQLite analyses for all 12 business questions, night/day and city-level contribution margins, and a randomized free-delivery experiment with confidence intervals and weekly trend checks.
+I delivered an interactive Streamlit dashboard, a CFO decision memo and documented validation steps; the key finding is that night orders currently lose ₹21.52 per order, so the service should be optimized before scaling.
